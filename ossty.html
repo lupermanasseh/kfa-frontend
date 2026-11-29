@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OSSTY 2027 · Kunav Family Association</title>
+    <meta
+      name="description"
+      content="OSSTY 2027 is a free medical outreach at Gbem Tsambe, Vandeikya, in March 2027. Services, consumables budget, venue, and how to give."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./src/output.css" rel="stylesheet" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23143028'/%3E%3Cpath d='M16 8v16M8 16h16' stroke='%23e6d3b4' stroke-width='1.6'/%3E%3C/svg%3E" />
+  </head>
+  <body class="bg-cream font-sans text-ink antialiased">
+    <header class="sticky top-0 z-50 border-b border-cream-deep/80 bg-cream/95 backdrop-blur-md">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-6 px-5 py-4 sm:px-8">
+        <a href="./index.html" class="group flex shrink-0 items-center gap-3">
+          <span class="grid size-10 place-items-center rounded-full border border-gold/70 text-gold" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 4.5v15M4.5 12h15" />
+              <circle cx="12" cy="12" r="8.25" />
+            </svg>
+          </span>
+          <span class="leading-tight">
+            <span class="block font-serif text-lg tracking-tight whitespace-nowrap">Kunav Family Association</span>
+            <span class="block text-xs tracking-wide text-muted">Federal Medical Centre Makurdi</span>
+          </span>
+        </a>
+
+        <button
+          id="menu-toggle"
+          type="button"
+          class="inline-flex size-10 items-center justify-center rounded-full border border-cream-deep text-forest md:hidden"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="sr-only">Open menu</span>
+          <svg id="icon-open" viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="icon-close" viewBox="0 0 24 24" class="hidden size-5" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+
+        <nav id="site-nav" class="hidden max-md:absolute max-md:inset-x-0 max-md:top-full max-md:border-b max-md:border-cream-deep max-md:bg-cream max-md:px-5 max-md:py-4 md:block">
+          <ul class="flex flex-col gap-1 text-sm tracking-wide text-forest md:flex-row md:items-center md:gap-4 lg:gap-7">
+            <li><a class="block rounded-full px-3 py-2 transition hover:bg-sage hover:text-ink md:px-0 md:py-0 md:hover:bg-transparent" href="./index.html#home">Home</a></li>
+            <li><a class="block rounded-full px-3 py-2 transition hover:bg-sage hover:text-ink md:px-0 md:py-0 md:hover:bg-transparent" href="./index.html#about">About Us</a></li>
+            <li><a class="block rounded-full px-3 py-2 transition hover:bg-sage hover:text-ink md:px-0 md:py-0 md:hover:bg-transparent" href="./leadership.html">Leadership</a></li>
+            <li><a class="block rounded-full px-3 py-2 font-medium text-ink md:px-0 md:py-0" href="./ossty.html" aria-current="page">OSSTY 2027</a></li>
+            <li>
+              <a class="mt-2 inline-flex rounded-full bg-forest px-4 py-2 text-cream transition hover:bg-forest-mid md:mt-0" href="./index.html#contact">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="bg-forest text-cream">
+        <div class="mx-auto max-w-6xl px-5 py-16 sm:px-8 lg:py-24">
+          <p class="text-xs tracking-[0.22em] text-gold-light uppercase">March 2027 · Gbem Tsambe</p>
+          <h1 class="mt-5 max-w-3xl font-serif text-5xl leading-[1.05] font-medium tracking-tight sm:text-6xl">
+            OSSTY 2027
+          </h1>
+          <p class="mt-4 font-serif text-2xl text-gold-light italic sm:text-3xl">Operation Sor Man Sor Ityo Yough</p>
+          <p class="mt-8 max-w-2xl text-lg leading-relaxed font-light text-cream/85">
+            A free medical outreach for communities in Kunav land, held twice a year by Kunav healthcare professionals at Federal Medical Centre Makurdi. The next one is at Gbem Tsambe in Vandeikya Local Government.
+          </p>
+          <div class="mt-10 flex flex-wrap gap-x-6 gap-y-2 text-sm text-cream/75">
+            <a class="underline decoration-gold-light/50 underline-offset-4 hover:text-cream" href="#care">Care offered</a>
+            <a class="underline decoration-gold-light/50 underline-offset-4 hover:text-cream" href="#venue">Venue</a>
+            <a class="underline decoration-gold-light/50 underline-offset-4 hover:text-cream" href="#budget">Budget</a>
+            <a class="underline decoration-gold-light/50 underline-offset-4 hover:text-cream" href="#give">How to give</a>
+            <a class="underline decoration-gold-light/50 underline-offset-4 hover:text-cream" href="#patrons">Patrons</a>
+          </div>
+        </div>
+      </section>
+
+      <section aria-label="Outreach at a glance" class="border-b border-cream-deep">
+        <div class="mx-auto grid max-w-6xl grid-cols-2 lg:grid-cols-4">
+          <div class="border-r border-b border-cream-deep px-5 py-8 sm:px-8 lg:border-b-0">
+            <p class="font-serif text-3xl tracking-tight text-forest sm:text-4xl">Free</p>
+            <p class="mt-2 text-sm text-muted">Consultations, tests, medicines and minor surgery</p>
+          </div>
+          <div class="border-b border-cream-deep px-5 py-8 sm:px-8 lg:border-r lg:border-b-0">
+            <p class="font-serif text-3xl tracking-tight text-forest sm:text-4xl">2,500+</p>
+            <p class="mt-2 text-sm text-muted">People the outreach is planned to serve</p>
+          </div>
+          <div class="border-r border-cream-deep px-5 py-8 sm:px-8">
+            <p class="font-serif text-3xl tracking-tight text-forest sm:text-4xl">60+</p>
+            <p class="mt-2 text-sm text-muted">Minor procedures planned</p>
+          </div>
+          <div class="px-5 py-8 sm:px-8">
+            <p class="font-serif text-3xl tracking-tight text-forest sm:text-4xl">6 days</p>
+            <p class="mt-2 text-sm text-muted">On the grounds at Gbem Tsambe</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="care" class="scroll-mt-24">
+        <div class="mx-auto grid max-w-6xl gap-12 px-5 py-16 sm:px-8 lg:grid-cols-12 lg:py-24">
+          <div class="lg:col-span-4">
+            <p class="text-xs tracking-[0.22em] text-gold uppercase">Care offered</p>
+            <h2 class="mt-3 font-serif text-4xl leading-tight font-medium tracking-tight">What patients can receive</h2>
+            <p class="mt-4 leading-relaxed text-muted">Nothing is charged. Cases that need major surgery or intensive care are stabilised and referred to Federal Medical Centre Makurdi.</p>
+          </div>
+          <ul class="divide-y divide-cream-deep border-t border-cream-deep lg:col-span-8">
+            <li class="grid gap-1 py-5 sm:grid-cols-3 sm:gap-8">
+              <h3 class="font-medium text-forest">Consultations</h3>
+              <p class="text-muted sm:col-span-2">Primary care, reviews for hypertension and diabetes, care for older adults, and a treatment plan.</p>
+            </li>
+            <li class="grid gap-1 py-5 sm:grid-cols-3 sm:gap-8">
+              <h3 class="font-medium text-forest">Minor surgery</h3>
+              <p class="text-muted sm:col-span-2">Lipoma and cyst removal, wound care, and suturing, in a sterile setting.</p>
+            </li>
+            <li class="grid gap-1 py-5 sm:grid-cols-3 sm:gap-8">
+              <h3 class="font-medium text-forest">Eyes</h3>
+              <p class="text-muted sm:col-span-2">Vision checks, cataract screening, eye drops, and reading glasses.</p>
+            </li>
+            <li class="grid gap-1 py-5 sm:grid-cols-3 sm:gap-8">
+              <h3 class="font-medium text-forest">Mothers and children</h3>
+              <p class="text-muted sm:col-span-2">Antenatal checks, clean delivery kits, immunisation review, deworming, and nutrition advice.</p>
+            </li>
+            <li class="grid gap-1 py-5 sm:grid-cols-3 sm:gap-8">
+              <h3 class="font-medium text-forest">Tests</h3>
+              <p class="text-muted sm:col-span-2">Malaria, blood sugar, hepatitis B and C, HIV screening, and urine testing.</p>
+            </li>
+            <li class="grid gap-1 border-b border-cream-deep py-5 sm:grid-cols-3 sm:gap-8">
+              <h3 class="font-medium text-forest">Pharmacy</h3>
+              <p class="text-muted sm:col-span-2">Prescribed medicines dispensed on the grounds, including antimalarials, antibiotics, and medicines for blood pressure.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="venue" class="scroll-mt-24 border-t border-cream-deep">
+        <div class="mx-auto grid max-w-6xl gap-10 px-5 py-16 sm:px-8 lg:grid-cols-12 lg:py-24">
+          <div class="lg:col-span-5">
+            <p class="text-xs tracking-[0.22em] text-gold uppercase">Venue</p>
+            <h2 class="mt-3 font-serif text-4xl leading-tight font-medium tracking-tight">Gbem Tsambe</h2>
+            <p class="mt-4 leading-relaxed text-muted">Tsambe Ward, Vandeikya Local Government, Benue State. The grounds sit opposite Gbem Traditional Market, beside Tsambe Community Primary Health Centre and St. Michael’s Catholic Church.</p>
+            <dl class="mt-8 space-y-5 text-sm">
+              <div>
+                <dt class="font-medium text-forest">From Makurdi</dt>
+                <dd class="mt-1 leading-relaxed text-muted">Makurdi–Aliade–Gboko–Vandeikya, about two and a half hours. From the Vandeikya roundabout, take the Tsambe road to Gbem Market junction.</dd>
+              </div>
+              <div>
+                <dt class="font-medium text-forest">From Vandeikya town</dt>
+                <dd class="mt-1 leading-relaxed text-muted">About twelve minutes by car, or a commercial motorcycle, to the outreach grounds.</dd>
+              </div>
+              <div>
+                <dt class="font-medium text-forest">If someone is very ill</dt>
+                <dd class="mt-1 leading-relaxed text-muted">An ambulance bay is on site. Referrals go to Federal Medical Centre Makurdi.</dd>
+              </div>
+            </dl>
+            <p class="mt-8 text-sm text-muted">6.9580° N, 9.0715° E</p>
+            <a
+              class="mt-3 inline-flex text-sm text-forest underline decoration-gold/60 underline-offset-4"
+              href="https://www.google.com/maps/search/?api=1&query=Gbem+Tsambe+Vandeikya+Benue+Nigeria"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Open in Google Maps</a>
+          </div>
+          <div class="overflow-hidden rounded-3xl border border-cream-deep bg-white lg:col-span-7">
+            <iframe
+              title="Map of Gbem Tsambe, Vandeikya"
+              class="h-80 w-full border-0 sm:h-full sm:min-h-[420px]"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=9.0000%2C6.9000%2C9.1500%2C7.0200&amp;layer=mapnik&amp;marker=6.9580%2C9.0715"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section id="budget" class="scroll-mt-24 border-t border-cream-deep bg-sage/50">
+        <div class="mx-auto max-w-6xl px-5 py-16 sm:px-8 lg:py-24">
+          <div class="max-w-2xl">
+            <p class="text-xs tracking-[0.22em] text-gold uppercase">Consumables</p>
+            <h2 class="mt-3 font-serif text-4xl leading-tight font-medium tracking-tight">What the outreach needs</h2>
+            <p class="mt-4 leading-relaxed text-muted">Projected cost of medicines, surgical supplies, test kits, and protective equipment for the six days. Prices follow Federal Medical Centre Makurdi procurement rates.</p>
+          </div>
+
+          <dl class="mt-10 grid gap-px overflow-hidden rounded-2xl border border-cream-deep bg-cream-deep sm:grid-cols-3">
+            <div class="bg-cream px-5 py-6">
+              <dt class="text-sm text-muted">Target</dt>
+              <dd class="mt-1 font-serif text-3xl text-forest">₦14,850,000</dd>
+            </div>
+            <div class="bg-cream px-5 py-6">
+              <dt class="text-sm text-muted">Received</dt>
+              <dd class="mt-1 font-serif text-3xl text-forest">₦6,200,000</dd>
+            </div>
+            <div class="bg-cream px-5 py-6">
+              <dt class="text-sm text-muted">Still needed</dt>
+              <dd class="mt-1 font-serif text-3xl text-forest">₦8,650,000</dd>
+            </div>
+          </dl>
+
+          <div class="mt-8 overflow-x-auto rounded-2xl border border-cream-deep bg-cream">
+            <table class="w-full min-w-[640px] text-left text-sm">
+              <thead class="border-b border-cream-deep text-xs tracking-wide text-muted uppercase">
+                <tr>
+                  <th class="px-5 py-3 font-medium">Item</th>
+                  <th class="px-4 py-3 font-medium">Quantity</th>
+                  <th class="px-5 py-3 text-right font-medium">Amount</th>
+                </tr>
+              </thead>
+              <tbody class="text-ink">
+                <tr><th colspan="3" class="bg-sage/70 px-5 py-2 text-left text-xs font-medium tracking-wide text-forest uppercase">Medicines</th></tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Antimalarials (ACTs and artesunate) <span class="block text-xs text-muted">Partial, 60%</span></td>
+                  <td class="px-4 py-3 text-muted">850 packs</td>
+                  <td class="px-5 py-3 text-right">₦1,700,000</td>
+                </tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Antibiotics <span class="block text-xs text-muted">Still needed</span></td>
+                  <td class="px-4 py-3 text-muted">600 courses</td>
+                  <td class="px-5 py-3 text-right">₦1,500,000</td>
+                </tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Blood pressure and diabetes medicines <span class="block text-xs text-muted">Funded</span></td>
+                  <td class="px-4 py-3 text-muted">500 packs</td>
+                  <td class="px-5 py-3 text-right">₦950,000</td>
+                </tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Pain relief and vitamins <span class="block text-xs text-muted">Partial, 40%</span></td>
+                  <td class="px-4 py-3 text-muted">1,200 packs</td>
+                  <td class="px-5 py-3 text-right">₦780,000</td>
+                </tr>
+
+                <tr><th colspan="3" class="bg-sage/70 px-5 py-2 text-left text-xs font-medium tracking-wide text-forest uppercase">Surgery and wounds</th></tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Sutures and needles <span class="block text-xs text-muted">Still needed</span></td>
+                  <td class="px-4 py-3 text-muted">140 dozens</td>
+                  <td class="px-5 py-3 text-right">₦770,000</td>
+                </tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Sterile and examination gloves <span class="block text-xs text-muted">Funded</span></td>
+                  <td class="px-4 py-3 text-muted">90 boxes</td>
+                  <td class="px-5 py-3 text-right">₦810,000</td>
+                </tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Local anaesthetic and IV cannulas <span class="block text-xs text-muted">Partial, 50%</span></td>
+                  <td class="px-4 py-3 text-muted">80 lots</td>
+                  <td class="px-5 py-3 text-right">₦560,000</td>
+                </tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Dressings, gauze, and antiseptics <span class="block text-xs text-muted">Still needed</span></td>
+                  <td class="px-4 py-3 text-muted">1 lot</td>
+                  <td class="px-5 py-3 text-right">₦1,150,000</td>
+                </tr>
+
+                <tr><th colspan="3" class="bg-sage/70 px-5 py-2 text-left text-xs font-medium tracking-wide text-forest uppercase">Tests</th></tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Malaria rapid tests <span class="block text-xs text-muted">Funded</span></td>
+                  <td class="px-4 py-3 text-muted">2,200 tests</td>
+                  <td class="px-5 py-3 text-right">₦880,000</td>
+                </tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Hepatitis B, hepatitis C, and HIV tests <span class="block text-xs text-muted">Still needed</span></td>
+                  <td class="px-4 py-3 text-muted">900 kits</td>
+                  <td class="px-5 py-3 text-right">₦765,000</td>
+                </tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Blood sugar strips and urine dipsticks <span class="block text-xs text-muted">Partial, 30%</span></td>
+                  <td class="px-4 py-3 text-muted">1,600 units</td>
+                  <td class="px-5 py-3 text-right">₦560,000</td>
+                </tr>
+
+                <tr><th colspan="3" class="bg-sage/70 px-5 py-2 text-left text-xs font-medium tracking-wide text-forest uppercase">Mothers, children, and eyes</th></tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Clean delivery kits <span class="block text-xs text-muted">Still needed</span></td>
+                  <td class="px-4 py-3 text-muted">180 kits</td>
+                  <td class="px-5 py-3 text-right">₦1,350,000</td>
+                </tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Deworming and nutrition supplements <span class="block text-xs text-muted">Funded</span></td>
+                  <td class="px-4 py-3 text-muted">1,800 doses</td>
+                  <td class="px-5 py-3 text-right">₦576,000</td>
+                </tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Reading glasses <span class="block text-xs text-muted">Still needed</span></td>
+                  <td class="px-4 py-3 text-muted">650 pairs</td>
+                  <td class="px-5 py-3 text-right">₦975,000</td>
+                </tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Eye drops <span class="block text-xs text-muted">Partial, 50%</span></td>
+                  <td class="px-4 py-3 text-muted">400 bottles</td>
+                  <td class="px-5 py-3 text-right">₦520,000</td>
+                </tr>
+
+                <tr><th colspan="3" class="bg-sage/70 px-5 py-2 text-left text-xs font-medium tracking-wide text-forest uppercase">Infection control</th></tr>
+                <tr class="border-t border-cream-deep">
+                  <td class="px-5 py-3">Masks, aprons, and sharps disposal <span class="block text-xs text-muted">Funded</span></td>
+                  <td class="px-4 py-3 text-muted">1 lot</td>
+                  <td class="px-5 py-3 text-right">₦889,000</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-4 text-sm text-muted">Sealed, unexpired medicines, test kits, sutures, and spectacles can also be given in kind, after the pharmacy team checks them.</p>
+        </div>
+      </section>
+
+      <section id="give" class="scroll-mt-24 bg-forest text-cream">
+        <div class="mx-auto grid max-w-6xl gap-12 px-5 py-16 sm:px-8 lg:grid-cols-2 lg:py-24">
+          <div>
+            <p class="text-xs tracking-[0.22em] text-gold-light uppercase">How to give</p>
+            <h2 class="mt-3 font-serif text-4xl leading-tight font-medium tracking-tight">Gifts go to supplies</h2>
+            <p class="mt-4 max-w-md leading-relaxed font-light text-cream/80">Transfers buy the medicines, sutures, test kits, and delivery packs for Gbem Tsambe. Any amount is welcome. A statement of receipts and purchases is published after the outreach.</p>
+            <ul class="mt-8 space-y-3 text-sm text-cream/80">
+              <li>₦15,000 — medicines for two families</li>
+              <li>₦35,000 — one minor-surgery kit</li>
+              <li>₦50,000 — delivery kits for six mothers</li>
+              <li>₦150,000 — about 350 rapid tests</li>
+            </ul>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-forest-mid p-7">
+            <p class="text-sm text-gold-light">First City Monument Bank</p>
+            <dl class="mt-6 space-y-5">
+              <div>
+                <dt class="text-xs tracking-wide text-cream/60 uppercase">Account name</dt>
+                <dd class="mt-1 text-lg">Kunav Family Association (OSSTY Outreach)</dd>
+              </div>
+              <div>
+                <dt class="text-xs tracking-wide text-cream/60 uppercase">Account number</dt>
+                <dd class="mt-1 flex flex-wrap items-center gap-4">
+                  <span id="bank-acc-num" class="font-serif text-3xl tracking-wide text-gold-light">1084739251</span>
+                  <button id="copy-bank-btn" type="button" class="text-sm text-cream/80 underline decoration-gold-light/40 underline-offset-4">
+                    <span id="copy-bank-label">Copy</span>
+                  </button>
+                </dd>
+              </div>
+              <div class="grid grid-cols-2 gap-4 text-sm">
+                <div>
+                  <dt class="text-xs tracking-wide text-cream/60 uppercase">Bank code</dt>
+                  <dd class="mt-1">214</dd>
+                </div>
+                <div>
+                  <dt class="text-xs tracking-wide text-cream/60 uppercase">Narration</dt>
+                  <dd class="mt-1">OSSTY 2027 / your name</dd>
+                </div>
+              </div>
+            </dl>
+            <a
+              class="mt-8 inline-flex text-sm text-gold-light underline decoration-gold-light/40 underline-offset-4"
+              href="https://wa.me/2348030000000?text=Hello%20KFA%20Secretariat%2C%20I%20have%20made%20a%20donation%20for%20OSSTY%202027%20at%20Gbem%20Tsambe."
+              target="_blank"
+              rel="noopener noreferrer"
+            >Tell the secretariat on WhatsApp</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="patrons" class="scroll-mt-24">
+        <div class="mx-auto max-w-6xl px-5 py-16 sm:px-8 lg:py-24">
+          <div class="max-w-2xl">
+            <p class="text-xs tracking-[0.22em] text-gold uppercase">Patrons</p>
+            <h2 class="mt-3 font-serif text-4xl leading-tight font-medium tracking-tight">People who have carried this work</h2>
+          </div>
+          <ul class="mt-10 divide-y divide-cream-deep border-y border-cream-deep">
+            <li class="grid gap-1 py-6 sm:grid-cols-3 sm:gap-8">
+              <h3 class="font-serif text-2xl">Mrs. Hemba</h3>
+              <p class="text-muted sm:col-span-2">NAFDAC. Quality-assured medicines, regulatory help, and mother-care packages since 2023.</p>
+            </li>
+            <li class="grid gap-1 py-6 sm:grid-cols-3 sm:gap-8">
+              <h3 class="font-serif text-2xl">Dr. Kuma</h3>
+              <p class="text-muted sm:col-span-2">Benue State Ministry of Health, Sector-Wide Approach desk. Vaccines and primary-care alignment since 2022.</p>
+            </li>
+            <li class="grid gap-1 py-6 sm:grid-cols-3 sm:gap-8">
+              <h3 class="font-serif text-2xl">Dr. Ityavzua</h3>
+              <p class="text-muted sm:col-span-2">Federal University of Agriculture Makurdi. Patient registration, records, and health materials since 2021.</p>
+            </li>
+            <li class="grid gap-1 py-6 sm:grid-cols-3 sm:gap-8">
+              <h3 class="font-serif text-2xl">Dr. Ityo</h3>
+              <p class="text-muted sm:col-span-2">Consultant obstetrician and gynaecologist, Federal Medical Centre Makurdi. Women’s health supplies and referral support from the beginning.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="questions" class="scroll-mt-24 border-t border-cream-deep">
+        <div class="mx-auto max-w-3xl px-5 py-16 sm:px-8 lg:py-24">
+          <h2 class="font-serif text-4xl leading-tight font-medium tracking-tight">Questions</h2>
+          <div class="mt-8 divide-y divide-cream-deep border-y border-cream-deep">
+            <details class="group py-5">
+              <summary class="cursor-pointer list-none font-medium text-forest [&::-webkit-details-marker]:hidden">Is the care really free?</summary>
+              <p class="mt-3 leading-relaxed text-muted">Yes. Consultations, medicines, tests, glasses, and minor surgery are not charged. The cost is met by members and donors.</p>
+            </details>
+            <details class="group py-5">
+              <summary class="cursor-pointer list-none font-medium text-forest [&::-webkit-details-marker]:hidden">How can a clinician volunteer?</summary>
+              <p class="mt-3 leading-relaxed text-muted">Kunav staff at Federal Medical Centre Makurdi, and doctors, nurses, pharmacists, dentists, and laboratory scientists from elsewhere, can offer through the secretariat.</p>
+            </details>
+            <details class="group py-5">
+              <summary class="cursor-pointer list-none font-medium text-forest [&::-webkit-details-marker]:hidden">Can supplies be given instead of money?</summary>
+              <p class="mt-3 leading-relaxed text-muted">Yes. Sealed medicines within date, surgical supplies, rapid tests, and reading glasses are accepted after the pharmacy team checks them.</p>
+            </details>
+            <details class="group py-5">
+              <summary class="cursor-pointer list-none font-medium text-forest [&::-webkit-details-marker]:hidden">What happens if someone needs a major operation?</summary>
+              <p class="mt-3 leading-relaxed text-muted">They are stabilised on site and referred to Federal Medical Centre Makurdi with their notes.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-cream-deep bg-forest text-cream/75">
+      <div class="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-8 sm:px-8 md:flex-row md:items-center md:justify-between">
+        <p class="text-sm">© 2026 Kunav Family Association · Federal Medical Centre Makurdi</p>
+        <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <li><a class="transition hover:text-cream" href="./index.html#home">Home</a></li>
+          <li><a class="transition hover:text-cream" href="./index.html#about">About Us</a></li>
+          <li><a class="transition hover:text-cream" href="./leadership.html">Leadership</a></li>
+          <li><a class="text-cream transition hover:text-cream" href="./ossty.html">OSSTY 2027</a></li>
+          <li><a class="transition hover:text-cream" href="./index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.querySelector("#menu-toggle");
+      const nav = document.querySelector("#site-nav");
+      const iconOpen = document.querySelector("#icon-open");
+      const iconClose = document.querySelector("#icon-close");
+
+      const setOpen = (open) => {
+        toggle.setAttribute("aria-expanded", String(open));
+        toggle.querySelector(".sr-only").textContent = open ? "Close menu" : "Open menu";
+        nav.classList.toggle("hidden", !open);
+        iconOpen.classList.toggle("hidden", open);
+        iconClose.classList.toggle("hidden", !open);
+      };
+
+      toggle.addEventListener("click", () => {
+        setOpen(toggle.getAttribute("aria-expanded") !== "true");
+      });
+
+      nav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => setOpen(false));
+      });
+
+      const copyBankBtn = document.querySelector("#copy-bank-btn");
+      const bankAccNum = document.querySelector("#bank-acc-num");
+      const copyBankLabel = document.querySelector("#copy-bank-label");
+
+      copyBankBtn.addEventListener("click", async () => {
+        const text = bankAccNum.textContent.trim();
+        try {
+          await navigator.clipboard.writeText(text);
+          copyBankLabel.textContent = "Copied";
+          setTimeout(() => {
+            copyBankLabel.textContent = "Copy";
+          }, 2000);
+        } catch {
+          copyBankLabel.textContent = text;
+        }
+      });
+    </script>
+  </body>
+</html>

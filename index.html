@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kunav Family Association</title>
+    <meta
+      name="description"
+      content="Kunav Family Association is a fellowship of healthcare professionals at Federal Medical Centre Makurdi, rooted in Kunav and united in care."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./src/output.css" rel="stylesheet" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23143028'/%3E%3Cpath d='M16 8v16M8 16h16' stroke='%23e6d3b4' stroke-width='1.6'/%3E%3C/svg%3E" />
+  </head>
+  <body class="bg-cream font-sans text-ink antialiased">
+    <header class="sticky top-0 z-50 border-b border-cream-deep/80 bg-cream/95 backdrop-blur-md">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-6 px-5 py-4 sm:px-8">
+        <a href="./index.html#home" class="group flex shrink-0 items-center gap-3">
+          <span class="grid size-10 place-items-center rounded-full border border-gold/70 text-gold" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 4.5v15M4.5 12h15" />
+              <circle cx="12" cy="12" r="8.25" />
+            </svg>
+          </span>
+          <span class="leading-tight">
+            <span class="block font-serif text-lg tracking-tight whitespace-nowrap">Kunav Family Association</span>
+            <span class="block text-xs tracking-wide text-muted">Federal Medical Centre Makurdi</span>
+          </span>
+        </a>
+
+        <button
+          id="menu-toggle"
+          type="button"
+          class="inline-flex size-10 items-center justify-center rounded-full border border-cream-deep text-forest md:hidden"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="sr-only">Open menu</span>
+          <svg id="icon-open" viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="icon-close" viewBox="0 0 24 24" class="hidden size-5" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+
+        <nav id="site-nav" class="hidden max-md:absolute max-md:inset-x-0 max-md:top-full max-md:border-b max-md:border-cream-deep max-md:bg-cream max-md:px-5 max-md:py-4 md:block">
+          <ul class="flex flex-col gap-1 text-sm tracking-wide text-forest md:flex-row md:items-center md:gap-4 lg:gap-7">
+            <li><a class="block rounded-full px-3 py-2 transition hover:bg-sage hover:text-ink md:px-0 md:py-0 md:hover:bg-transparent" href="./index.html#home">Home</a></li>
+            <li><a class="block rounded-full px-3 py-2 transition hover:bg-sage hover:text-ink md:px-0 md:py-0 md:hover:bg-transparent" href="./index.html#about">About Us</a></li>
+            <li><a class="block rounded-full px-3 py-2 transition hover:bg-sage hover:text-ink md:px-0 md:py-0 md:hover:bg-transparent" href="./leadership.html">Leadership</a></li>
+            <li><a class="block rounded-full px-3 py-2 transition hover:bg-sage hover:text-ink md:px-0 md:py-0 md:hover:bg-transparent" href="./ossty.html">OSSTY 2027</a></li>
+            <li>
+              <a class="mt-2 inline-flex rounded-full bg-forest px-4 py-2 text-cream transition hover:bg-forest-mid md:mt-0" href="./index.html#contact">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="relative overflow-hidden bg-forest text-cream">
+        <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_85%_15%,rgba(230,211,180,0.18),transparent_36%),radial-gradient(circle_at_0%_100%,rgba(255,255,255,0.05),transparent_32%)]"></div>
+        <div class="relative mx-auto grid min-h-[78vh] max-w-6xl items-center gap-14 px-5 py-20 sm:px-8 lg:grid-cols-12 lg:py-28">
+          <div class="lg:col-span-7">
+            <p class="text-xs tracking-[0.22em] text-gold-light uppercase">Secretariat · Federal Medical Centre Makurdi</p>
+            <h1 class="mt-6 max-w-xl font-serif text-5xl leading-[1.05] font-medium tracking-tight sm:text-6xl lg:text-7xl">
+              Rooted in Kunav.<br />
+              <span class="text-gold-light italic">United in care.</span>
+            </h1>
+            <p class="mt-8 max-w-xl text-lg leading-relaxed font-light text-cream/85">
+              We are over 130 healthcare professionals from the Kunav community, turning fellowship into better health and a stronger future for our people.
+            </p>
+            <div class="mt-10 flex flex-wrap items-center gap-4">
+              <a href="./ossty.html" class="inline-flex items-center gap-2 rounded-full bg-gold-light px-5 py-3 text-sm font-medium text-forest transition hover:bg-cream">
+                OSSTY 2027
+                <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+              <a href="./index.html#about" class="text-sm text-cream/80 underline decoration-gold-light/50 underline-offset-4 transition hover:text-cream">About the association</a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <ol class="space-y-6 border-l border-gold-light/30 pl-6">
+              <li>
+                <p class="text-xs tracking-[0.18em] text-gold-light uppercase">01</p>
+                <p class="mt-1 font-serif text-4xl leading-none sm:text-5xl">Our hands.</p>
+              </li>
+              <li>
+                <p class="text-xs tracking-[0.18em] text-gold-light uppercase">02</p>
+                <p class="mt-1 font-serif text-4xl leading-none sm:text-5xl">Our home.</p>
+              </li>
+              <li>
+                <p class="text-xs tracking-[0.18em] text-gold-light uppercase">03</p>
+                <p class="mt-1 font-serif text-4xl leading-none sm:text-5xl">Our people.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="scroll-mt-24">
+        <div class="mx-auto grid max-w-6xl gap-12 px-5 py-20 sm:px-8 lg:grid-cols-12 lg:gap-16 lg:py-28">
+          <div class="lg:col-span-5">
+            <p class="text-xs tracking-[0.22em] text-gold uppercase">About us</p>
+            <h2 class="mt-4 font-serif text-4xl leading-tight font-medium tracking-tight sm:text-5xl">More than an association</h2>
+            <p class="mt-6 font-serif text-2xl leading-snug text-forest italic">A family with a shared responsibility.</p>
+          </div>
+          <div class="space-y-6 border-t border-gold/40 pt-8 text-lg leading-relaxed text-muted lg:col-span-7 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-12">
+            <p>Born from a common heritage and strengthened by our work in healthcare, KFA connects Kunav staff of Federal Medical Centre Makurdi around fellowship, culture and service.</p>
+            <p>Our work is powered by voluntary member contributions. That independence keeps every effort personal, accountable and close to the people it is designed to serve.</p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-label="Association at a glance" class="bg-forest text-cream">
+        <div class="mx-auto grid max-w-6xl grid-cols-2 lg:grid-cols-4">
+          <article class="border-b border-white/10 px-5 py-10 sm:px-8 lg:border-r lg:border-b-0">
+            <svg viewBox="0 0 24 24" class="size-6 text-gold-light" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M16 19v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1" />
+              <circle cx="9.5" cy="7.5" r="2.5" />
+              <path d="M20 19v-1a3.5 3.5 0 0 0-2.5-3.35" />
+              <path d="M16.5 5.2a2.5 2.5 0 0 1 0 4.6" />
+            </svg>
+            <p class="mt-6 font-serif text-4xl tracking-tight">130+</p>
+            <p class="mt-2 text-sm tracking-wide text-cream/75">Active members</p>
+          </article>
+          <article class="border-b border-l border-white/10 px-5 py-10 sm:px-8 lg:border-b-0 lg:border-r">
+            <svg viewBox="0 0 24 24" class="size-6 text-gold-light" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 4.6-7 9-7 9z" />
+            </svg>
+            <p class="mt-6 font-serif text-4xl tracking-tight">100%</p>
+            <p class="mt-2 text-sm tracking-wide text-cream/75">Voluntary</p>
+          </article>
+          <article class="border-t border-white/10 px-5 py-10 sm:px-8 lg:border-t-0 lg:border-r">
+            <svg viewBox="0 0 24 24" class="size-6 text-gold-light" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <rect x="4" y="5" width="16" height="15" rx="2" />
+              <path d="M8 3v4M16 3v4M4 10h16" />
+            </svg>
+            <p class="mt-6 font-serif text-4xl tracking-tight">Twice</p>
+            <p class="mt-2 text-sm tracking-wide text-cream/75">Yearly outreach</p>
+          </article>
+          <article class="border-t border-l border-white/10 px-5 py-10 sm:px-8 lg:border-t-0 lg:border-l-0">
+            <svg viewBox="0 0 24 24" class="size-6 text-gold-light" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11z" />
+              <circle cx="12" cy="10" r="2.2" />
+            </svg>
+            <p class="mt-6 font-serif text-4xl tracking-tight">Free</p>
+            <p class="mt-2 text-sm tracking-wide text-cream/75">Care in Kunav land</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="ossty" class="scroll-mt-24 bg-sage">
+        <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
+          <div class="grid items-start gap-10 lg:grid-cols-12 lg:gap-16">
+            <div class="lg:col-span-7">
+              <p class="text-xs tracking-[0.22em] text-gold uppercase">Main program</p>
+              <h2 class="mt-4 font-serif text-4xl leading-tight font-medium tracking-tight sm:text-5xl">Operation Sor Man Sor Ityo Yough</h2>
+              <p class="mt-5 inline-flex items-center gap-2 rounded-full border border-forest/15 bg-cream px-3 py-1 text-xs tracking-[0.16em] text-forest uppercase">
+                <svg viewBox="0 0 24 24" class="size-3.5" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M12 4v16M4 12h16" />
+                </svg>
+                Code name OSSTY
+              </p>
+              <p class="mt-8 max-w-2xl text-lg leading-relaxed text-muted">
+                OSSTY is a free medical outreach targeting various communities in Kunav land. It is held on a bi-annual basis.
+              </p>
+              <div class="mt-8 flex flex-wrap items-center gap-4">
+                <a
+                  href="./ossty.html"
+                  class="inline-flex items-center gap-2 rounded-full bg-forest px-6 py-3 text-sm font-semibold text-cream shadow-sm transition hover:bg-forest-mid"
+                >
+                  <span>Explore OSSTY 2027 Page (Map, Budget & Donors)</span>
+                  <svg viewBox="0 0 24 24" class="size-4 text-gold-light" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <aside class="rounded-3xl bg-forest p-8 text-cream lg:col-span-5">
+              <p class="text-xs tracking-[0.2em] text-gold-light uppercase">Next outreach</p>
+              <p class="mt-4 font-serif text-4xl tracking-tight">March 2027</p>
+              <dl class="mt-8 space-y-5 text-sm">
+                <div class="flex gap-3">
+                  <svg viewBox="0 0 24 24" class="mt-0.5 size-5 shrink-0 text-gold-light" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11z" />
+                    <circle cx="12" cy="10" r="2.2" />
+                  </svg>
+                  <div>
+                    <dt class="text-cream/60">Venue</dt>
+                    <dd class="mt-0.5 text-base text-cream">Gbem Tsambe, Vandeikya Local Government</dd>
+                  </div>
+                </div>
+                <div class="flex gap-3">
+                  <svg viewBox="0 0 24 24" class="mt-0.5 size-5 shrink-0 text-gold-light" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <rect x="4" y="5" width="16" height="15" rx="2" />
+                    <path d="M8 3v4M16 3v4M4 10h16" />
+                  </svg>
+                  <div>
+                    <dt class="text-cream/60">Cadence</dt>
+                    <dd class="mt-0.5 text-base text-cream">Bi-annual</dd>
+                  </div>
+                </div>
+                <div class="flex gap-3">
+                  <svg viewBox="0 0 24 24" class="mt-0.5 size-5 shrink-0 text-gold-light" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <path d="M12 3v18M7 8h7.5a3 3 0 0 1 0 6H7" />
+                  </svg>
+                  <div>
+                    <dt class="text-cream/60">Access</dt>
+                    <dd class="mt-0.5 text-base text-cream">Free to the community</dd>
+                  </div>
+                </div>
+              </dl>
+              <div class="mt-8 border-t border-white/10 pt-6">
+                <a
+                  href="./ossty.html"
+                  class="flex items-center justify-between rounded-2xl bg-forest-mid/60 px-4 py-3 text-sm text-gold-light transition hover:bg-forest-mid hover:text-cream"
+                >
+                  <span>View Map & Consumables Budget</span>
+                  <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="scroll-mt-24" aria-labelledby="model-heading">
+        <div class="mx-auto grid max-w-6xl gap-12 px-5 py-20 sm:px-8 lg:grid-cols-12 lg:gap-16 lg:py-28">
+          <div class="lg:col-span-5">
+            <p class="text-xs tracking-[0.22em] text-gold uppercase">Our model</p>
+            <h2 id="model-heading" class="mt-4 font-serif text-4xl leading-tight font-medium tracking-tight sm:text-5xl">Generosity is our engine.</h2>
+          </div>
+          <div class="lg:col-span-7">
+            <p class="border-t border-gold/40 pt-8 text-lg leading-relaxed text-muted">
+              No compulsory levies. No faceless machinery. KFA’s work grows from members choosing to give their time, expertise and resources for the community that raised us.
+            </p>
+            <ul class="mt-10 grid gap-4 sm:grid-cols-3">
+              <li class="rounded-2xl bg-sage px-4 py-5">
+                <svg viewBox="0 0 24 24" class="size-5 text-forest" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <circle cx="12" cy="12" r="8" />
+                  <path d="M12 8v4l2.5 2" />
+                </svg>
+                <p class="mt-4 font-medium text-ink">Time</p>
+              </li>
+              <li class="rounded-2xl bg-sage px-4 py-5">
+                <svg viewBox="0 0 24 24" class="size-5 text-forest" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M8 20V9.5L12 4l4 5.5V20" />
+                  <path d="M8 14h8" />
+                </svg>
+                <p class="mt-4 font-medium text-ink">Expertise</p>
+              </li>
+              <li class="rounded-2xl bg-sage px-4 py-5">
+                <svg viewBox="0 0 24 24" class="size-5 text-forest" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M12 4c2.5 2.8 4 5.2 4 8a4 4 0 1 1-8 0c0-2.8 1.5-5.2 4-8z" />
+                </svg>
+                <p class="mt-4 font-medium text-ink">Resources</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="leadership" class="scroll-mt-24 border-t border-cream-deep">
+        <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
+          <div class="max-w-2xl">
+            <p class="text-xs tracking-[0.22em] text-gold uppercase">Leadership</p>
+            <h2 class="mt-4 font-serif text-4xl leading-tight font-medium tracking-tight sm:text-5xl">Stewardship close to the work.</h2>
+            <p class="mt-6 text-lg leading-relaxed text-muted">
+              KFA is a member-led fellowship of Kunav healthcare professionals, with its secretariat at Federal Medical Centre Makurdi. What holds it together is shared, not distant.
+            </p>
+            <a href="./leadership.html" class="mt-8 inline-flex items-center gap-2 rounded-full bg-forest px-5 py-3 text-sm font-medium text-cream transition hover:bg-forest-mid">
+              Meet the executive
+              <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+          <div class="mt-12 grid gap-5 md:grid-cols-3">
+            <article class="rounded-3xl border border-cream-deep bg-white/40 p-7">
+              <p class="font-serif text-2xl">Fellowship</p>
+              <p class="mt-3 leading-relaxed text-muted">Kunav staff of Federal Medical Centre Makurdi, connected as a family.</p>
+            </article>
+            <article class="rounded-3xl border border-cream-deep bg-white/40 p-7">
+              <p class="font-serif text-2xl">Culture</p>
+              <p class="mt-3 leading-relaxed text-muted">A common heritage that keeps the association personal and accountable.</p>
+            </article>
+            <article class="rounded-3xl border border-cream-deep bg-white/40 p-7">
+              <p class="font-serif text-2xl">Service</p>
+              <p class="mt-3 leading-relaxed text-muted">Hands, skill and resources offered freely for the people of Kunav.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="scroll-mt-24 bg-forest text-cream">
+        <div class="mx-auto grid max-w-6xl gap-10 px-5 py-20 sm:px-8 lg:grid-cols-2 lg:py-24">
+          <div>
+            <p class="text-xs tracking-[0.22em] text-gold-light uppercase">Contact</p>
+            <h2 class="mt-4 font-serif text-4xl leading-tight font-medium tracking-tight sm:text-5xl">The secretariat</h2>
+            <p class="mt-6 max-w-md text-lg leading-relaxed font-light text-cream/80">
+              Enquiries for the Kunav Family Association are received through the secretariat at Federal Medical Centre Makurdi.
+            </p>
+          </div>
+          <address class="not-italic lg:justify-self-end">
+            <p class="text-sm tracking-wide text-gold-light">Kunav Family Association</p>
+            <p class="mt-3 font-serif text-3xl leading-snug">Federal Medical Centre Makurdi</p>
+            <p class="mt-3 text-cream/75">Benue State, Nigeria</p>
+          </address>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 bg-forest-mid text-cream/75">
+      <div class="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-8 sm:px-8 md:flex-row md:items-center md:justify-between">
+        <p class="text-sm">© 2026 Kunav Family Association</p>
+        <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <li><a class="transition hover:text-cream" href="./index.html#home">Home</a></li>
+          <li><a class="transition hover:text-cream" href="./index.html#about">About Us</a></li>
+          <li><a class="transition hover:text-cream" href="./leadership.html">Leadership</a></li>
+          <li><a class="transition hover:text-cream" href="./ossty.html">OSSTY 2027</a></li>
+          <li><a class="transition hover:text-cream" href="./index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.querySelector("#menu-toggle");
+      const nav = document.querySelector("#site-nav");
+      const iconOpen = document.querySelector("#icon-open");
+      const iconClose = document.querySelector("#icon-close");
+
+      const setOpen = (open) => {
+        toggle.setAttribute("aria-expanded", String(open));
+        toggle.querySelector(".sr-only").textContent = open ? "Close menu" : "Open menu";
+        nav.classList.toggle("hidden", !open);
+        iconOpen.classList.toggle("hidden", open);
+        iconClose.classList.toggle("hidden", !open);
+      };
+
+      toggle.addEventListener("click", () => {
+        setOpen(toggle.getAttribute("aria-expanded") !== "true");
+      });
+
+      nav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => setOpen(false));
+      });
+    </script>
+  </body>
+</html>
