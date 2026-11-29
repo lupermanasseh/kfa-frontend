@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Impact · Kunav Family Association</title>
+    <meta
+      name="description"
+      content="Photographs from past OSSTY medical outreaches by the Kunav Family Association: gatherings, treatment, minor surgery, eye checks, and medicines."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./src/output.css" rel="stylesheet" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23143028'/%3E%3Cpath d='M16 8v16M8 16h16' stroke='%23e6d3b4' stroke-width='1.6'/%3E%3C/svg%3E" />
+  </head>
+  <body class="bg-cream font-sans text-ink antialiased">
+    <header class="sticky top-0 z-50 border-b border-cream-deep/80 bg-cream/95 backdrop-blur-md">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-6 px-5 py-4 sm:px-8">
+        <a href="./index.html" class="group flex shrink-0 items-center gap-3">
+          <img
+            src="./assets/leadership/kfa_logo.jpeg"
+            alt=""
+            width="48"
+            height="48"
+            class="size-12 shrink-0 rounded-full object-cover"
+          />
+          <span class="leading-tight">
+            <span class="block font-serif text-lg tracking-tight whitespace-nowrap">Kunav Family Association</span>
+            <span class="block text-xs tracking-wide text-muted">Federal Medical Centre Makurdi</span>
+          </span>
+        </a>
+
+        <button
+          id="menu-toggle"
+          type="button"
+          class="inline-flex size-10 items-center justify-center rounded-full border border-cream-deep text-forest lg:hidden"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="sr-only">Open menu</span>
+          <svg id="icon-open" viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="icon-close" viewBox="0 0 24 24" class="hidden size-5" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+
+        <nav id="site-nav" class="hidden max-lg:absolute max-lg:inset-x-0 max-lg:top-full max-lg:border-b max-lg:border-cream-deep max-lg:bg-cream max-lg:px-5 max-lg:py-4 lg:block">
+          <ul class="flex flex-col gap-1 text-sm tracking-wide text-forest lg:flex-row lg:items-center lg:gap-7">
+            <li><a class="block rounded-full px-3 py-2 transition hover:bg-sage hover:text-ink lg:px-0 lg:py-0 lg:hover:bg-transparent" href="./index.html#home">Home</a></li>
+            <li><a class="block rounded-full px-3 py-2 transition hover:bg-sage hover:text-ink lg:px-0 lg:py-0 lg:hover:bg-transparent" href="./index.html#about">About Us</a></li>
+            <li><a class="block rounded-full px-3 py-2 transition hover:bg-sage hover:text-ink lg:px-0 lg:py-0 lg:hover:bg-transparent" href="./leadership.html">Leadership</a></li>
+            <li><a class="block rounded-full px-3 py-2 transition hover:bg-sage hover:text-ink lg:px-0 lg:py-0 lg:hover:bg-transparent" href="./constitution.html">Constitution</a></li>
+            <li><a class="block rounded-full px-3 py-2 font-medium text-ink lg:px-0 lg:py-0" href="./impact.html" aria-current="page">Impact</a></li>
+            <li><a class="block rounded-full px-3 py-2 transition hover:bg-sage hover:text-ink lg:px-0 lg:py-0 lg:hover:bg-transparent" href="./ossty.html">OSSTY 2027</a></li>
+            <li>
+              <a class="mt-2 inline-flex rounded-full bg-forest px-4 py-2 text-cream transition hover:bg-forest-mid lg:mt-0" href="./index.html#contact">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="bg-forest text-cream">
+        <div class="mx-auto max-w-6xl px-5 py-16 sm:px-8 lg:py-24">
+          <p class="text-xs tracking-[0.22em] text-gold-light uppercase">Past OSSTY outreaches</p>
+          <h1 class="mt-5 max-w-3xl font-serif text-5xl leading-[1.05] font-medium tracking-tight sm:text-6xl">
+            Impact
+          </h1>
+          <p class="mt-4 font-serif text-2xl text-gold-light italic sm:text-3xl">What the outreach looks like</p>
+          <p class="mt-8 max-w-2xl text-lg leading-relaxed font-light text-cream/85">
+            Photographs from earlier free medical outreaches in Kunav land. They follow the same sequence each time: people gather, clinicians treat, and medicines go home with patients.
+          </p>
+          <div class="mt-10 flex flex-wrap gap-x-6 gap-y-2 text-sm text-cream/75">
+            <a class="underline decoration-gold-light/50 underline-offset-4 hover:text-cream" href="#gathering">01 Gathering</a>
+            <a class="underline decoration-gold-light/50 underline-offset-4 hover:text-cream" href="#treatment">02 Treatment</a>
+            <a class="underline decoration-gold-light/50 underline-offset-4 hover:text-cream" href="#surgery">03 Surgery</a>
+            <a class="underline decoration-gold-light/50 underline-offset-4 hover:text-cream" href="#eyes">04 Eyes</a>
+            <a class="underline decoration-gold-light/50 underline-offset-4 hover:text-cream" href="#medicines">05 Medicines</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="gathering" class="scroll-mt-24 border-b border-cream-deep">
+        <div class="mx-auto grid max-w-6xl items-center gap-8 px-5 py-16 sm:px-8 lg:grid-cols-12 lg:py-24">
+          <div class="lg:col-span-4">
+            <p class="text-xs tracking-[0.22em] text-gold uppercase">01 · Gathering</p>
+            <h2 class="mt-3 font-serif text-4xl leading-tight font-medium tracking-tight">People come to the grounds</h2>
+            <p class="mt-4 leading-relaxed text-muted">Residents arrive and wait their turn. Tents mark the stations, and the queue is the first sign that the outreach is open.</p>
+          </div>
+          <figure class="lg:col-span-8">
+            <img
+              src="./assets/leadership/09_outreach_crowd.png"
+              alt="A large crowd gathered outdoors beside tents at a free medical outreach."
+              class="h-80 w-full rounded-3xl object-cover"
+              width="1200"
+              height="480"
+            />
+            <figcaption class="mt-3 text-sm text-muted">Residents gathered for a free outreach.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="treatment" class="scroll-mt-24 border-b border-cream-deep">
+        <div class="mx-auto grid max-w-6xl items-center gap-8 px-5 py-16 sm:px-8 lg:grid-cols-12 lg:py-24">
+          <div class="lg:col-span-4">
+            <p class="text-xs tracking-[0.22em] text-gold uppercase">02 · Treatment</p>
+            <h2 class="mt-3 font-serif text-4xl leading-tight font-medium tracking-tight">Care at the table</h2>
+            <p class="mt-4 leading-relaxed text-muted">Clinicians examine and treat patients on site, including procedures that can be done safely outside the hospital.</p>
+          </div>
+          <figure class="lg:col-span-8">
+            <img
+              src="./assets/leadership/01_medical_outreach_treatment.png"
+              alt="A clinician in gloves treating a patient's foot during an outreach."
+              class="aspect-[3/4] w-full max-w-md rounded-3xl object-cover"
+              width="1200"
+              height="480"
+            />
+            <figcaption class="mt-3 text-sm text-muted">A clinician treating a patient during outreach.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="surgery" class="scroll-mt-24 border-b border-cream-deep">
+        <div class="mx-auto grid max-w-6xl items-center gap-8 px-5 py-16 sm:px-8 lg:grid-cols-12 lg:py-24">
+          <div class="lg:col-span-4">
+            <p class="text-xs tracking-[0.22em] text-gold uppercase">03 · Surgery</p>
+            <h2 class="mt-3 font-serif text-4xl leading-tight font-medium tracking-tight">Minor surgery on the grounds</h2>
+            <p class="mt-4 leading-relaxed text-muted">Some cases are small operations, done with sterile instruments where the patient is seen. Operations that need a theatre are referred to Federal Medical Centre Makurdi.</p>
+          </div>
+          <figure class="lg:col-span-8">
+            <img
+              src="./assets/leadership/04_patient_undergoing_surgery.png"
+              alt="Gloved hands performing a minor surgical procedure during an outreach."
+              class="aspect-[4/3] w-full rounded-3xl object-cover"
+              width="1200"
+              height="480"
+            />
+            <figcaption class="mt-3 text-sm text-muted">A minor procedure during an outreach. This photograph shows the operation.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="eyes" class="scroll-mt-24 border-b border-cream-deep">
+        <div class="mx-auto grid max-w-6xl items-center gap-8 px-5 py-16 sm:px-8 lg:grid-cols-12 lg:py-24">
+          <div class="lg:col-span-4">
+            <p class="text-xs tracking-[0.22em] text-gold uppercase">04 · Eyes</p>
+            <h2 class="mt-3 font-serif text-4xl leading-tight font-medium tracking-tight">A vision check</h2>
+            <p class="mt-4 leading-relaxed text-muted">Sight is tested with a trial frame. Reading glasses are given when they help, and cases that need further care are noted for referral.</p>
+          </div>
+          <figure class="lg:col-span-8">
+            <img
+              src="./assets/leadership/13_eye_refraction_treatment.png"
+              alt="A clinician holding a reading chart while a woman wears a trial frame for an eye test."
+              class="aspect-[4/3] w-full rounded-3xl object-cover"
+              width="1200"
+              height="480"
+            />
+            <figcaption class="mt-3 text-sm text-muted">An eye check with a trial frame.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="medicines" class="scroll-mt-24">
+        <div class="mx-auto grid max-w-6xl items-center gap-8 px-5 py-16 sm:px-8 lg:grid-cols-12 lg:py-24">
+          <div class="lg:col-span-4">
+            <p class="text-xs tracking-[0.22em] text-gold uppercase">05 · Medicines</p>
+            <h2 class="mt-3 font-serif text-4xl leading-tight font-medium tracking-tight">Medicines ready to give</h2>
+            <p class="mt-4 leading-relaxed text-muted">Medicines and consumables are assembled so a prescribed treatment can be dispensed before people leave the grounds.</p>
+          </div>
+          <figure class="lg:col-span-8">
+            <img
+              src="./assets/leadership/02_medical_consumables_donation.png"
+              alt="Members standing behind tables covered with boxes of medicines and medical consumables."
+              class="h-80 w-full rounded-3xl object-cover"
+              width="1200"
+              height="480"
+            />
+            <figcaption class="mt-3 text-sm text-muted">Medicines and consumables prepared for patients.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="bg-forest text-cream">
+        <div class="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-16 sm:px-8 md:flex-row md:items-center md:justify-between lg:py-24">
+          <div class="max-w-xl">
+            <p class="text-xs tracking-[0.22em] text-gold-light uppercase">Next outreach</p>
+            <h2 class="mt-4 font-serif text-4xl leading-tight font-medium tracking-tight">OSSTY 2027 continues this work</h2>
+            <p class="mt-4 text-lg leading-relaxed font-light text-cream/85">The next free outreach is at Gbem Tsambe, Vandeikya, in March 2027.</p>
+          </div>
+          <a href="./ossty.html" class="inline-flex items-center gap-2 rounded-full bg-gold-light px-5 py-3 text-sm font-medium text-forest transition hover:bg-cream">
+            OSSTY 2027
+            <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-cream-deep bg-forest text-cream/75">
+      <div class="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-8 sm:px-8 md:flex-row md:items-center md:justify-between">
+        <div class="text-sm">
+          <p>© 2026 Kunav Family Association · Federal Medical Centre Makurdi</p>
+          <p class="mt-2">
+            <a class="transition hover:text-cream" href="mailto:info@kfafmcmakurdi.org">info@kfafmcmakurdi.org</a>
+            <span aria-hidden="true"> · </span>
+            <a class="transition hover:text-cream" href="tel:+2347030564405">+234 7030564405</a>
+          </p>
+        </div>
+        <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <li><a class="transition hover:text-cream" href="./index.html#home">Home</a></li>
+          <li><a class="transition hover:text-cream" href="./index.html#about">About Us</a></li>
+          <li><a class="transition hover:text-cream" href="./leadership.html">Leadership</a></li>
+          <li><a class="transition hover:text-cream" href="./constitution.html">Constitution</a></li>
+          <li><a class="text-cream" href="./impact.html">Impact</a></li>
+          <li><a class="transition hover:text-cream" href="./ossty.html">OSSTY 2027</a></li>
+          <li><a class="transition hover:text-cream" href="./index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.querySelector("#menu-toggle");
+      const nav = document.querySelector("#site-nav");
+      const iconOpen = document.querySelector("#icon-open");
+      const iconClose = document.querySelector("#icon-close");
+
+      const setOpen = (open) => {
+        toggle.setAttribute("aria-expanded", String(open));
+        toggle.querySelector(".sr-only").textContent = open ? "Close menu" : "Open menu";
+        nav.classList.toggle("hidden", !open);
+        iconOpen.classList.toggle("hidden", open);
+        iconClose.classList.toggle("hidden", !open);
+      };
+
+      toggle.addEventListener("click", () => {
+        setOpen(toggle.getAttribute("aria-expanded") !== "true");
+      });
+
+      nav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => setOpen(false));
+      });
+    </script>
+  </body>
+</html>
